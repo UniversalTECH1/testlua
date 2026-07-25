@@ -378,7 +378,7 @@ do
 										task.wait(0.3)
 										HumanoidRootPart.CFrame = HumanoidRootPartCFrame
 										u68:Notify({
-											Title = "Pick Drop Gun",
+											Title = "Auto Get Gun",
 											Content = "Successfully picked up the dropped gun!",
 											Duration = 3,
 											Icon = "check",
@@ -483,38 +483,49 @@ do
 							end
 						end
 					end)
-        v1:AddTheme({
-	      Name = "Obsidian Black",
-       	Accent = Color3.fromHex("#8B8B8B"),
-       	Dialog = Color3.fromHex("#111111"),
-      	Outline = Color3.fromHex("#444444"),
-      	Text = Color3.fromHex("#FFFFFF"),
-	      Placeholder = Color3.fromHex("#888888"),
-      	Background = Color3.fromHex("#050505"),
-      	Button = Color3.fromHex("#1A1A1A"),
-	       = Color3.fromHex("#D4D4D4"),
-	          Name = "Midnight Black",
-	          Accent = Color3.fromHex("#A1A1AA"),
-	          Dialog = Color3.fromHex("#101010"),
-	          Outline = Color3.fromHex("#3F3F46"),
-	          Text = Color3.fromHex("#FFFFFF"),
-	          Placeholder = Color3.fromHex("#71717A"),
-          	Background = Color3.fromHex("#050505"),
-	          = Color3.fromHex("#18181B"),
-	          Icon = Color3.fromHex("#D4D4D8"),
-
-          })
-          v1:AddTheme({ 
-	        Name = "Dark",
-	        Accent = Color3.fromHex("#18181B"),
-	        Dialog = Color3.fromHex("#161616"),
-	        Outline = Color3.fromHex("#FFFFFF"),
-	        Text = Color3.fromHex("#FFFFFF"),
-	        Placeholder = Color3.fromHex("#7A7A7A"),
-	        Background = Color3.fromHex("#101010"),
-	        Button = Color3.fromHex("#252525"),
-          Icon = Color3.fromHex("#A1A1AA"),
-
+					v1:AddTheme({
+						Name = "Purple Neon",
+						Accent = Color3.fromHex("#c026d3"),
+						Dialog = Color3.fromHex("#1a0033"),
+						Outline = Color3.fromHex("#e879f9"),
+						Text = Color3.fromHex("#f3e8ff"),
+						Placeholder = Color3.fromHex("#d8b4fe"),
+						Background = Color3.fromHex("#0c001f"),
+						Button = Color3.fromHex("#3b0764"),
+						Icon = Color3.fromHex("#e879f9"),
+					})
+					v1:AddTheme({
+						Name = "Cyber Purple",
+						Accent = Color3.fromHex("#a855f7"),
+						Dialog = Color3.fromHex("#1f0a33"),
+						Outline = Color3.fromHex("#c084fc"),
+						Text = Color3.fromHex("#f3e8ff"),
+						Placeholder = Color3.fromHex("#c4b5fd"),
+						Background = Color3.fromHex("#0f051a"),
+						Button = Color3.fromHex("#4c1d95"),
+						Icon = Color3.fromHex("#d946ef"),
+					})
+					v1:AddTheme({
+						Name = "Magenta Neon",
+						Accent = Color3.fromHex("#ff00ff"),
+						Dialog = Color3.fromHex("#140022"),
+						Outline = Color3.fromHex("#ff77ff"),
+						Text = Color3.fromHex("#ffffff"),
+						Placeholder = Color3.fromHex("#ff99ff"),
+						Background = Color3.fromHex("#0a0014"),
+						Button = Color3.fromHex("#4a007a"),
+						Icon = Color3.fromHex("#ff00ff"),
+					})
+					v1:AddTheme({
+						Name = "Halloween",
+						Accent = Color3.fromHex("#271700"),
+						Dialog = Color3.fromHex("#3f2400"),
+						Outline = Color3.fromHex("#FFFFFF"),
+						Text = Color3.fromHex("#FFFFFF"),
+						Placeholder = Color3.fromHex("#7a7a7a"),
+						Background = Color3.fromHex("#3f2400"),
+						Button = Color3.fromHex("#52525b"),
+						Icon = Color3.fromHex("#ff9100"),
 					})
 					v1:AddTheme({
 						Name = "Crimson",
@@ -550,15 +561,15 @@ do
 						Icon = Color3.fromHex("#a1a1aa"),
 					})
 					v79 = v1:CreateWindow({
-						Title = "Kryzen Hub",
+						Title = "Zuri Hub",
 						Icon = "zap",
-						Author = "YT: KryzenOPScript",
+						Author = "YT: ZuriScripts",
 						Folder = "ToolScriptsHub",
 						Size = UDim2.fromOffset(580, 460),
 						MinSize = Vector2.new(560, 350),
 						MaxSize = Vector2.new(850, 560),
 						Transparent = true,
-						Theme = "Midnight Black",
+						Theme = "Purple Neon",
 						Resizable = false,
 						SideBarWidth = 200,
 						BackgroundImageTransparency = 0.42,
@@ -571,7 +582,7 @@ do
 						},
 					})
 					v79:EditOpenButton({
-						Title = "Kryzen Hub",
+						Title = "Zuri Hub",
 						Icon = "crown",
 						CornerRadius = UDim.new(0, 16),
 						StrokeThickness = 2,
@@ -585,7 +596,7 @@ do
 						Color = Color3.fromHex("#a855f7"),
 						Radius = 8,
 					})
-					v1:SetTheme("Midnight Black")
+					v1:SetTheme("Purple Neon")
 					v79:ToggleTransparency(true)
 
 					local u80 = v1
@@ -1358,7 +1369,7 @@ do
 		})
 
 		local t15 = {
-			Title = "Throw Knife Button",
+			Title = "Auto Knife Throw",
 		}
 		local u173 = t1
 
@@ -1370,7 +1381,7 @@ do
 		v171:Toggle(t15)
 
 		local t16 = {
-			Title = "Throw Knife Button",
+			Title = "Knife Throw Button",
 		}
 
 		local function u175()
@@ -1440,7 +1451,7 @@ do
 
 						if v491 and u102(v491) then
 							u100:Notify({
-								Title = "Auto thrown Knife",
+								Title = "Knife Thrown",
 								Content = "Thrown at nearest player!",
 								Duration = 1.5,
 							})
@@ -1548,7 +1559,7 @@ do
 		Locked = false,
 	})
 	local t19 = {
-		Title = "SHOOT MURDERER",
+		Title = "Shoot Murderer Button",
 	}
 
 	local function u186()
@@ -1984,7 +1995,7 @@ function t32.Callback(p46)
 	u223.AntiFling = p46
 	u224(p46)
 	u225:Notify({
-		Title = "Avoid Fling",
+		Title = "Anti Fling",
 		Content = p46 and "Enabled" or "Disabled",
 		Duration = 2,
 	})
@@ -2023,7 +2034,7 @@ function t34.Callback(p48)
 	u33 = p48
 	u230.AntiAFK = p48
 	u231:Notify({
-		Title = "Enabled AFK",
+		Title = "Anti AFK",
 		Content = p48 and "Enabled" or "Disabled",
 		Duration = 2,
 	})
@@ -2220,4 +2231,4 @@ spawn8(function()
 	end
 end)
 u23 = false
-print("Kryzen Loaded")
+print("Zuri Hub Loaded")
